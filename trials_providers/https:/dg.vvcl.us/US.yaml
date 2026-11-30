@@ -1,0 +1,9 @@
+%YAML 1.1
+---
+proxies:
+- {name: 🇺🇸 专线A1-美国1-4倍率 - VVCloud, server: df.668fx.com, port: 25429, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇺🇸 专线A1-美国2-三网优化4倍率 - VVCloud, server: df.668fx.com, port: 50155, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇺🇸 专线A1-美国3-三网优化Y2B视频快-4倍率 - VVCloud, server: df.668fx.com, port: 51467, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇺🇸 专线A1-美国4-家宽IP银行 视频全解锁-4倍率 - VVCloud, server: df.668fx.com, port: 56512, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇺🇸 专线A1-美国5-家宽ChatGPT流媒体银行全解锁-4倍率 - VVCloud, server: df.668fx.com, port: 29988, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇺🇸 专线A1-美国8-双ISP家宽IP-适合AI-Claude等-4倍率 - VVCloud, server: df.668fx.com, port: 8135, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}

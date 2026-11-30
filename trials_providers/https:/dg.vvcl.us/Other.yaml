@@ -1,0 +1,11 @@
+%YAML 1.1
+---
+proxies:
+- {name: ✅付费后可用全部线路 - VVCloud, server: df.668fx.com, port: 49642, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: ℹ️ ✅续费网址:https://getvv.cloud - VVCloud, server: df.668fx.com, port: 49642, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇰🇷 专线A1-韩国1家宽IP全解锁-4倍率 - VVCloud, server: df.668fx.com, port: 25997, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇻🇳 专线A1-越南1家宽住宅IP全解锁-4倍率 - VVCloud, server: df.668fx.com, port: 24308, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇬🇧 专线A1-伦敦3-解锁BBC iPlayer极纯家宽IP流媒体全解锁-4倍率 - VVCloud, server: df.668fx.com, port: 29110, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇩🇪 专线A1-德国1-4倍率 - VVCloud, server: df.668fx.com, port: 5139, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇳🇱 专线A1-荷兰1-4倍率 - VVCloud, server: df.668fx.com, port: 23639, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇵🇭 专线A1-菲律宾1-4倍率 - VVCloud, server: df.668fx.com, port: 55311, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
