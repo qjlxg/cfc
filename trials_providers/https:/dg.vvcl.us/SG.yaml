@@ -1,6 +1,6 @@
 %YAML 1.1
 ---
 proxies:
-- {name: 🇸🇬 专线A1-新加坡1-4倍率 - VVCloud, server: df.668fx.com, port: 35058, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
-- {name: 🇸🇬 专线A1-新加坡2-4倍率 - VVCloud, server: df.668fx.com, port: 57598, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
-- {name: 🇸🇬 专线A1-新加坡3-4倍率 - VVCloud, server: df.668fx.com, port: 37923, type: ss, cipher: chacha20-ietf-poly1305, password: 2f643c4f-d1bb-4246-b5ac-3a60ac046394, udp: true}
+- {name: 🇸🇬 专线A1-新加坡1-4倍率 - VVCloud, server: df.668fx.com, port: 35058, type: ss, cipher: chacha20-ietf-poly1305, password: 1abacef3-b376-47f1-aa26-29c32e1f458a, udp: true}
+- {name: 🇸🇬 专线A1-新加坡2-4倍率 - VVCloud, server: df.668fx.com, port: 57598, type: ss, cipher: chacha20-ietf-poly1305, password: 1abacef3-b376-47f1-aa26-29c32e1f458a, udp: true}
+- {name: 🇸🇬 专线A1-新加坡3-4倍率 - VVCloud, server: df.668fx.com, port: 37923, type: ss, cipher: chacha20-ietf-poly1305, password: 1abacef3-b376-47f1-aa26-29c32e1f458a, udp: true}
