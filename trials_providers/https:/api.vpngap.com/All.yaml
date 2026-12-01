@@ -1,0 +1,33 @@
+%YAML 1.1
+---
+proxies:
+- {name: (US) 🇺🇸 New York 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (US) 🇺🇸 New York 02 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (US) 🇺🇸 Los Angeles 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (US) 🇺🇸 Los Angeles 02 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (US) 🇺🇸 Chicago 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (US) 🇭🇰 Central 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (HK) 🇭🇰 Kowloon 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (HK) 🇭🇰 Tsim Sha Tsui 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (HK) 🇭🇰 Mong Kok 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (HK) 🇭🇰 Wan Chai 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (SG) 🇸🇬 Marina Bay 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (SG) 🇸🇬 Orchard 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (SG) 🇸🇬 Jurong 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (SG) 🇸🇬 Changi 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (JP) 🇯🇵 Tokyo 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (JP) 🇯🇵 Tokyo 02 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (JP) 🇯🇵 Osaka 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (JP) 🇯🇵 Osaka 02 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (TW) 🇹🇼 Taipei 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (TW) 🇹🇼 Taichung 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (TW) 🇹🇼 Kaohsiung 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (KR) 🇰🇷 Seoul 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (KR) 🇰🇷 Busan 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (GB) 🇬🇧 London 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (GB) 🇬🇧 London 02 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (DE) 🇩🇪 Frankfurt 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (FR) 🇫🇷 Paris 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (AU) 🇦🇺 Sydney 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (CA) 🇨🇦 Toronto 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: (NL) 🇳🇱 Amsterdam 01 - VPN Service, server: 147.79.20.202, port: 10086, type: vmess, uuid: 2b97b45d-b12c-48f6-95e0-9cde02016ca5, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
