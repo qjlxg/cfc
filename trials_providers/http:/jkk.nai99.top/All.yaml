@@ -1,5 +1,5 @@
 %YAML 1.1
 ---
 proxies:
-- {name: 🇮🇩 苹果ID账号：Zhijiaoo3757612@outlook.com密码：UEq3nHGpgn - 奈奈加速, server: rhfghfghfg, port: 1424, type: ss, cipher: chacha20-ietf-poly1305, password: cdabfd73-f7e9-40ad-bdf1-730704f1c0eb, udp: true}
-- {name: 🇮🇩 苹果ID账号：sunyhzro4@hotmail.com密码：9iSA9P9@ - 奈奈加速, server: sdgjlkdsgg, port: 6331, type: ss, cipher: chacha20-ietf-poly1305, password: cdabfd73-f7e9-40ad-bdf1-730704f1c0eb, udp: true}
+- {name: 🇮🇩 苹果ID账号：Zhijiaoo3757612@outlook.com密码：UEq3nHGpgn - 奈奈加速, server: rhfghfghfg, port: 1424, type: ss, cipher: chacha20-ietf-poly1305, password: 1ac968d0-3d5d-411d-9c33-ae5fa421b3b0, udp: true}
+- {name: 🇮🇩 苹果ID账号：sunyhzro4@hotmail.com密码：9iSA9P9@ - 奈奈加速, server: sdgjlkdsgg, port: 6331, type: ss, cipher: chacha20-ietf-poly1305, password: 1ac968d0-3d5d-411d-9c33-ae5fa421b3b0, udp: true}

@@ -1,4 +1,4 @@
 %YAML 1.1
 ---
 proxies:
-- {name: 🇯🇵 日本 - V2Board, server: 43.167.238.198, port: 3002, type: vmess, uuid: 36638b41-221b-4f45-8aa4-9a10b61d609a, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
+- {name: 🇯🇵 日本 - V2Board, server: 43.167.238.198, port: 3002, type: vmess, uuid: 25867c25-3277-4e86-93be-841a7e8419a7, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, udp: true}
