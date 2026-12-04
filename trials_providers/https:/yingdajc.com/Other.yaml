@@ -1,0 +1,5 @@
+%YAML 1.1
+---
+proxies:
+- {name: ℹ️ 公告：旧服务器即将停运，请及时联系 - 盈达机场, server: 127.0.0.1, port: 1, type: ss, cipher: aes-128-gcm, password: service-announcement-information-only, udp: true}
+- {name: ℹ️ 联系：+v dyvorn / Q 2305514358 - 盈达机场, server: 127.0.0.1, port: 1, type: ss, cipher: aes-128-gcm, password: service-announcement-information-only, udp: true}

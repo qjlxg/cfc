@@ -1,0 +1,11 @@
+%YAML 1.1
+---
+proxies:
+- {name: 🇭🇰 香港-模拟-01（测试） - 魔方云加速（测试环境）, server: 192.0.2.10, port: 20000, type: ss, cipher: chacha20-ietf-poly1305, password: 6d61993f-480d-4a69-9b2d-aa06eaa14b7f, udp: true}
+- {name: 🇹🇼 台湾-模拟-01（测试） - 魔方云加速（测试环境）, server: 192.0.2.11, port: 20001, type: ss, cipher: chacha20-ietf-poly1305, password: 6d61993f-480d-4a69-9b2d-aa06eaa14b7f, udp: true}
+- {name: 🇯🇵 日本-模拟-01（测试） - 魔方云加速（测试环境）, server: 192.0.2.12, port: 20002, type: ss, cipher: chacha20-ietf-poly1305, password: 6d61993f-480d-4a69-9b2d-aa06eaa14b7f, udp: true}
+- {name: 🇸🇬 新加坡-模拟-01（测试） - 魔方云加速（测试环境）, server: 192.0.2.13, port: 20003, type: ss, cipher: chacha20-ietf-poly1305, password: 6d61993f-480d-4a69-9b2d-aa06eaa14b7f, udp: true}
+- {name: 🇺🇸 美国-模拟-01（测试） - 魔方云加速（测试环境）, server: 192.0.2.14, port: 20004, type: ss, cipher: chacha20-ietf-poly1305, password: 6d61993f-480d-4a69-9b2d-aa06eaa14b7f, udp: true}
+- {name: 🇩🇪 德国-模拟-01（测试） - 魔方云加速（测试环境）, server: 192.0.2.15, port: 20005, type: ss, cipher: chacha20-ietf-poly1305, password: 6d61993f-480d-4a69-9b2d-aa06eaa14b7f, udp: true}
+- {name: 🇳🇱 荷兰-模拟-01（测试） - 魔方云加速（测试环境）, server: 192.0.2.16, port: 20006, type: ss, cipher: chacha20-ietf-poly1305, password: 6d61993f-480d-4a69-9b2d-aa06eaa14b7f, udp: true}
+- {name: 🇫🇮 芬兰-模拟-01（测试） - 魔方云加速（测试环境）, server: 192.0.2.17, port: 20007, type: ss, cipher: chacha20-ietf-poly1305, password: 6d61993f-480d-4a69-9b2d-aa06eaa14b7f, udp: true}
