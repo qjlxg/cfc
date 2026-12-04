@@ -1,0 +1,11 @@
+%YAML 1.1
+---
+proxies:
+- {name: 🇭🇰香港 01 | 1.0x - FluxCloud, server: 47.242.70.76, port: 2053, type: trojan, password: e18bb13a-cf9d-44f4-9448-f649199a676c, sni: s9.zvsv.cn, skip-cert-verify: true, network: grpc, grpc-opts: {grpc-service-name: grpchongkong2}, udp: true}
+- {name: 🇭🇰香港 02 | 1.0x - FluxCloud, server: 45.194.20.124, port: 25714, type: trojan, password: e18bb13a-cf9d-44f4-9448-f649199a676c, sni: s3.bhxrc.cn, skip-cert-verify: true, network: grpc, grpc-opts: {grpc-service-name: grpchongkong2}, udp: true}
+- {name: 🇭🇰香港 03 | 1.0x - FluxCloud, server: 45.194.20.124, port: 25714, type: trojan, password: e18bb13a-cf9d-44f4-9448-f649199a676c, sni: s9.zvsv.cn, skip-cert-verify: true, network: grpc, grpc-opts: {grpc-service-name: grpchongkong2}, udp: true}
+- {name: 🇭🇰香港 04 | 1.0x - FluxCloud, server: 45.194.20.124, port: 25714, type: trojan, password: e18bb13a-cf9d-44f4-9448-f649199a676c, sni: s3.bhxrc.cn, skip-cert-verify: true, network: grpc, grpc-opts: {grpc-service-name: grpchongkong2}, udp: true}
+- {name: 🇭🇰香港 05 | 1.0x - FluxCloud, server: 47.242.70.76, port: 2053, type: trojan, password: e18bb13a-cf9d-44f4-9448-f649199a676c, sni: s9.zvsv.cn, skip-cert-verify: true, network: grpc, grpc-opts: {grpc-service-name: grpchongkong2}, udp: true}
+- {name: 🇭🇰香港 06 | 1.0x - FluxCloud, server: 45.194.20.124, port: 25714, type: trojan, password: e18bb13a-cf9d-44f4-9448-f649199a676c, sni: s3.bhxrc.cn, skip-cert-verify: true, network: grpc, grpc-opts: {grpc-service-name: grpchongkong2}, udp: true}
+- {name: 🇭🇰香港 07 | 0.5x - FluxCloud, server: 45.194.20.124, port: 25714, type: trojan, password: e18bb13a-cf9d-44f4-9448-f649199a676c, sni: s9.zvsv.cn, skip-cert-verify: true, network: grpc, grpc-opts: {grpc-service-name: grpchongkong3}, udp: true}
+- {name: 🇭🇰香港 08 | 0.5x - FluxCloud, server: 45.194.20.124, port: 25714, type: trojan, password: e18bb13a-cf9d-44f4-9448-f649199a676c, sni: s3.bhxrc.cn, skip-cert-verify: true, network: grpc, grpc-opts: {grpc-service-name: grpchongkong2}, udp: true}
