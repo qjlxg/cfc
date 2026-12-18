@@ -1,0 +1,5 @@
+%YAML 1.1
+---
+proxies:
+- {name: '🇮🇩 User ID: 19054 - V2Board', server: expired.example.com, port: 80, type: vmess, uuid: 18724be3-fd4f-4a22-bc94-04dd67263fcf, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /expired, headers: {Host: expired.example.com}}, udp: true}
+- {name: Gói của bạn đã hết hạn - V2Board, server: expired.example.com, port: 80, type: vmess, uuid: 18724be3-fd4f-4a22-bc94-04dd67263fcf, alterId: 0, cipher: auto, tls: false, skip-cert-verify: true, network: ws, ws-opts: {path: /expired, headers: {Host: expired.example.com}}, udp: true}

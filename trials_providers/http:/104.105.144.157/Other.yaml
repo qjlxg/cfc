@@ -1,0 +1,5 @@
+%YAML 1.1
+---
+proxies:
+- {name: ℹ️ 邮箱：aqbsztuo306@gmail.com - V2Board, server: 127.0.0.1, port: 65535, type: ss, cipher: aes-128-gcm, password: expired, udp: true}
+- {name: ℹ️ 网站：104.105.144.157 - V2Board, server: 127.0.0.1, port: 65535, type: ss, cipher: aes-128-gcm, password: expired, udp: true}
